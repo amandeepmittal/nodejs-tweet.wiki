@@ -1,6 +1,4 @@
-Welcome to the nodejs-tweet wiki!
-
-# Create a Simple Twitter Bot with Node.js
+# Create a Simple Twitter Bot with Node.js Part 1
 
 ![](images/1-c19BGyJS9_XZ-qo4O8H65Q.jpeg)
 
